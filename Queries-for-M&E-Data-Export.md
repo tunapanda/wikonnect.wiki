@@ -1,4 +1,6 @@
-Create a user in the system [/api/v1/users](https://app.wikonnect.org/api/v1/users)
+Create a user in the system
+
+[/api/v1/users](https://app.wikonnect.org/api/v1/users)
 ```json
 {
   "username": "string",
@@ -6,7 +8,9 @@ Create a user in the system [/api/v1/users](https://app.wikonnect.org/api/v1/use
 }
 ```
 
-Use the login credentials for the created user to get a token response for use in subsequent queries [/api/v1/auth/](https://app.wikonnect.org/api/v1/auth/)
+Use the login credentials for the created user to get a token response for use in subsequent queries
+
+[/api/v1/auth/](https://app.wikonnect.org/api/v1/auth/)
 
 `POST` user credentials in the body to get a token response
 ```json
@@ -16,7 +20,9 @@ Use the login credentials for the created user to get a token response for use i
 ```
 
 
-Get total learners and learner with 2 completed chapters [/api/v1/dashboard/learners](https://app.wikonnect.org/api/v1/dashboard/learners/)
+Get total learners(`total`) and learner who have completed 2 chapters(`quarterly`)
+
+[/api/v1/dashboard/learners](https://app.wikonnect.org/api/v1/dashboard/learners/)
 ```json
 {
   "total": "4752",
@@ -37,7 +43,9 @@ Get total learners and learner with 2 completed chapters [/api/v1/dashboard/lear
 }
 ```
 
-Get chapters with more than 2 completion status [/api/v1/dashboard/completed/](https://app.wikonnect.org/api/v1/dashboard/completed/)
+Get chapters completed by 2 or more learners
+
+[/api/v1/dashboard/completed/](https://app.wikonnect.org/api/v1/dashboard/completed/)
 
 ```json
 {
@@ -64,10 +72,11 @@ Get chapters with more than 2 completion status [/api/v1/dashboard/completed/](h
 ```
 
 
-Number of content creators and content creators with more than 10 chapters created [/api/v1/dashboard/creators/](https://app.wikonnect.org/api/v1/dashboard/creators/)
+Total number of content creators(`total`) and content creators with 10 or more chapters created (`with_10_chapters`) [/api/v1/dashboard/creators/](https://app.wikonnect.org/api/v1/dashboard/creators/)
 ```json
 {
   "total": 30,
-  "with_10_chapters": 45
+  "with_10_chapters": 45,
+  "created_by_users": 5
 }
 ```
