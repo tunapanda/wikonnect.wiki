@@ -1,4 +1,4 @@
-Welcome to the swag wiki!
+Welcome to the Wikonnect wiki!
 
 ## API Documentation
 * [Koa.js app & Routing](https://github.com/tunapanda/swag/wiki/API:-The-Koa.js-App-&-Routing)
